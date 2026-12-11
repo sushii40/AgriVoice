@@ -1,0 +1,7 @@
+{
+    "validation_wer": 73.06,
+    "validation_cer": 24.28,
+    "epochs": 3,
+    "training_samples": 10860,
+    "validation_samples": 1202
+}
