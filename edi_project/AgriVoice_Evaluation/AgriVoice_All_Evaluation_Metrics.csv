@@ -1,0 +1,4 @@
+Metric,Baseline,Fine-tuned,Status
+WER (%),96.28,67.43,Calculated
+CER (%),33.94,20.83,Calculated
+Exact Match Accuracy (%),0.0,0.0,Calculated
